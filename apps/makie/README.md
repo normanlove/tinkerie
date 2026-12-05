@@ -170,6 +170,12 @@ cut-out to lighten any part, a pattern panel, or a raised surface texture.
 **IKEA SKÅDIS:** hooks, shelves, bins, tool holders, connector plates, cable
 holders, rod holders and phone stands that hang on SKÅDIS pegboards.
 
+**Gridfinity:** baseplates (open, closed floor, or with magnet pockets) and
+stackable bins in the open Gridfinity system: 42 mm grid, 7 mm height units,
+stacking lip, dividers, a scoop, and magnet or M3 screw holes in the underside.
+Bins drop into baseplates and stack on each other, and fit other people's
+Gridfinity parts. Pick *Solid* for a blank bin to carve your own pockets into.
+
 **Board mounts:** besides plates, standoffs, trays, cases, lids and bezels,
 boards can now slide into **slide-in rails** or a **slide-in case** with an end cap.
 

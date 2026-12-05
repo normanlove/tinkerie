@@ -127,7 +127,7 @@ export function refreshToolbar() {
 
 // ---------------- library ----------------
 let libCat = 'All';
-const CATS = ['All', 'Basic', 'Holes', 'Hardware', 'Mechanical', 'Gears', 'Hoses', 'Pegboard', 'Electronics', 'Sketch'];
+const CATS = ['All', 'Basic', 'Holes', 'Hardware', 'Mechanical', 'Gears', 'Hoses', 'Pegboard', 'Gridfinity', 'Electronics', 'Sketch'];
 const thumbs = {};
 let thumbR = null;
 

@@ -124,7 +124,7 @@ APPS = [
         "33 hardware parts: bolts, nuts, washers, standoffs, bearings, heat-set inserts…",
         "35 smart holes: nut traps, magnet pockets, fan and stepper mounts, USB-C and HDMI cut-outs",
         "50 mechanical parts: gears, pulleys, cams, hinges, springs, knobs, brackets, boxes, jars",
-        "Hose fittings, cable channels, drag-chain links, IKEA SKÅDIS hooks and bins",
+        "Hose fittings, cable channels, drag-chain links, IKEA SKÅDIS hooks and bins, Gridfinity baseplates and bins",
       ]),
       ("Gears and motion", "Design mechanisms, then check they work.", [
         "Spur, helical, herringbone, bevel, worm, rack, planetary, cycloidal and non-circular gears",

@@ -43,6 +43,7 @@ window.TEACH = {
     "Gears": ["Gears", "Spur, bevel, planetary and other gears that mesh correctly. Two gears with the same module fit together."],
     "Hoses": ["Hoses and pipes", "Hose barbs, elbows, adapters, clamps and fittings for air and water."],
     "Pegboard": ["Pegboard", "Hooks and holders that clip into standard pegboard, for organising tools."],
+    "Gridfinity": ["Gridfinity", "Baseplates and stackable bins in the open Gridfinity system (42 mm grid, 7 mm height units). Bins click into baseplates and stack on each other, and they fit any other Gridfinity bins and baseplates."],
     "Electronics": ["Electronics", "Cases, mounts and standoffs for Raspberry Pi, Arduino, ESP32 and other boards, plus cut-outs for connectors and buttons."],
     "Sketch|Custom shape": ["Sketch", "Draw any outline in 2D, then pull it up into a solid or spin it around to make round things like vases and knobs."],
 
