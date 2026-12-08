@@ -210,7 +210,7 @@ APPS = [
     pairs=[("makie", "Uses your measured clearances so printed parts fit."), ("probie", "Watch your printer's serial output.")],
   ),
   dict(
-    id="flashie", needshort="Board or SD card", name="Flashie", ver="0.10.2-alpha", color="#7b5cf5", icon="flashie.svg",
+    id="flashie", needshort="Board or SD card", name="Flashie", ver="0.11.0-alpha", color="#7b5cf5", icon="flashie.svg",
     tagline="Put new firmware on your boards, and operating systems on SD cards.",
     short="Flash ESP32, Pico, Arduino and STM32 boards, build programs from blocks, make keyboard firmware, and write SD cards and USB installers.",
     need="A microcontroller board, or an SD card / USB drive",
