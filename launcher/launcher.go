@@ -42,7 +42,7 @@ var Apps = []App{
 	{"wirie", "Wirie", "Circuit board designer, with Keebie keyboards, Boardie, Calcie, Pinnie and Powerie", "0.17.0-alpha", "wirie.png", "", false},
 	{"makie", "Makie", "3D-printing part designer. Builds cases for Wirie boards and keyboards", "0.14.0-alpha", "makie.png", "", false},
 	{"tunie", "Tunie", "3D printer tuning and calibration", "0.6.2-alpha", "tunie.png", "", false},
-	{"flashie", "Flashie", "Firmware flasher for ESP32, Pico, Arduino and STM32, keyboard firmware maker, and SD card / USB image writer", "0.10.2-alpha", "flashie.svg", "", false},
+	{"flashie", "Flashie", "Firmware flasher for ESP32, Pico, Arduino and STM32, keyboard firmware maker, and SD card / USB image writer", "0.11.0-alpha", "flashie.svg", "", false},
 	{"scopie", "Scopie", "Oscilloscope: Hantek 6022, network scopes and more", "0.11.4-alpha", "scopie.png", "", false},
 	{"meterie", "Meterie", "PC multimeter: HoldPeak, UNI-T, OWON, Brymen, Fluke…", "0.8.3-alpha", "meterie.png", "", false},
 	{"probie", "Probie", "Serial monitor and logic analyser that explains captures in plain words: its own, and Scopie's and Meterie's", "0.8.3-alpha", "probie.svg", "", false},
