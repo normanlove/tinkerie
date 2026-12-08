@@ -146,6 +146,7 @@ function fits(it){
   const tags = I.devices[I.device].tags || [];
   if(!tags.length) return true;
   const own = it.devices || [];
+  if(tags.includes('x86')) return own.includes('x86');   // a PC: hide the Raspberry Pi systems
   if(own.length && !own.some(t => tags.includes(t))) return false;
   if(it.subitems && !it.url) return it.subitems.some(fits);
   return true;
@@ -173,7 +174,7 @@ function renderOS(){
     rows += `<div class="imgitem" data-own="1" data-help="Use custom image"><div class="ph">📁</div><div class="t"><b>Use my own image file</b><span>An .img or .iso (Linux, or a Windows 10/11 installer), or one packed as .zip, .xz, .zst, .gz or .bz2</span></div><div class="m">›</div></div>`;
   }
   if(!rows) rows = '<div class="imgempty">Nothing here suits the device you picked.</div>';
-  const foot = I.top ? `<span>${I.cached ? 'Offline — showing the last OS list Flashie saw.' : 'From Raspberry Pi’s official OS list, the same one Raspberry Pi Imager uses.'}</span><div style="flex:1"></div><button class="btn ghost" id="imgClear" data-help="Clear image cache">Clear image cache</button>` : '';
+  const foot = I.top ? `<span>${I.cached ? 'Offline — showing the last OS list Flashie saw.' : 'Raspberry Pi systems come from Raspberry Pi’s official OS list (the one Raspberry Pi Imager uses); PC systems come from each project’s own download site, checked against its published checksum.'}</span><div style="flex:1"></div><button class="btn ghost" id="imgClear" data-help="Clear image cache">Clear image cache</button>` : '';
   modal(title, rows, foot, !!level);
   $i('#imgMBody').onclick = async e => {
     const row = e.target.closest('.imgitem'); if(!row) return;
@@ -203,7 +204,7 @@ function setOS(it){
   if(it){
     b.innerHTML = `<b>${escI(it.name)}</b><span>${escI([it.release_date, it.image_download_size ? hb(it.image_download_size) + ' download' : ''].filter(Boolean).join(' · '))}</span>`;
   } else {
-    b.innerHTML = '<b>Choose OS</b><span>Raspberry Pi OS and more, or your own image file</span>';
+    b.innerHTML = '<b>Choose OS</b><span>Raspberry Pi OS, Linux and Windows for PCs, or your own image</span>';
   }
   b.classList.toggle('set', !!it);
   setNote('');

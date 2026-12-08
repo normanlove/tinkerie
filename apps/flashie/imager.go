@@ -149,10 +149,22 @@ func tidy(items []osItem) []osItem {
 	return out
 }
 
-func fetchOSList(u string) (osList, bool, error) {
-	var l osList
+func fetchOSList(u string) (l osList, cached bool, err error) {
+	if strings.HasPrefix(u, "builtin://") { // PC lists built into Flashie
+		items, err := builtinList(u)
+		return osList{OSList: items}, false, err
+	}
 	if u == "" {
 		u = osListURL
+	}
+	if u == osListURL {
+		defer func() { // PC (x86-64) choices go on the end of Raspberry Pi's list
+			if err == nil {
+				dev, top := pcTop()
+				l.Imager.Devices = append(l.Imager.Devices, dev...)
+				l.OSList = append(l.OSList, top...)
+			}
+		}()
 	}
 	pu, err := url.Parse(u)
 	if err != nil || pu.Scheme != "https" {
@@ -161,7 +173,6 @@ func fetchOSList(u string) (osList, bool, error) {
 	key := sha1.Sum([]byte(u))
 	cache := filepath.Join(imagesDir(), "oslist-"+hex.EncodeToString(key[:6])+".json")
 	var body []byte
-	cached := false
 	resp, err := httpGet(u, "application/json")
 	if err == nil {
 		if resp.StatusCode == 200 {
@@ -206,6 +217,15 @@ func safeName(s string) string {
 // download fetches a catalogue image into the cache (resuming a partial
 // download), checking its SHA-256. It returns the cached file's path.
 func download(it osItem, cancel *atomic.Bool, tell func(done, total int64)) (string, error) {
+	origURL := it.URL
+	if strings.HasPrefix(it.URL, "msdl:") { // Windows: Microsoft's links expire, so ask for a fresh one
+		tell(0, 0)
+		u, err := resolveMSDL(it.URL)
+		if err != nil {
+			return "", err
+		}
+		it.URL = u
+	}
 	pu, err := url.Parse(it.URL)
 	if err != nil || pu.Scheme != "https" {
 		return "", errors.New("that image's address isn't https")
@@ -215,7 +235,7 @@ func download(it osItem, cancel *atomic.Bool, tell func(done, total int64)) (str
 		key = key[:16]
 	}
 	if key == "" {
-		k := sha1.Sum([]byte(it.URL))
+		k := sha1.Sum([]byte(origURL))
 		key = hex.EncodeToString(k[:8])
 	}
 	final := filepath.Join(imagesDir(), key+"-"+safeName(pu.Path))
