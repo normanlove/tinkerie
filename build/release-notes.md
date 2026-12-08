@@ -10,14 +10,13 @@ Free maker tools by **nrmluvdev**: Wirie, Makie, Tunie, Flashie, Scopie, Meterie
 
 Each package has a *READ ME FIRST.txt*.
 
-<!-- release notes for 0.32.1-alpha: package.sh checks this line, so update the notes with every version -->
+<!-- release notes for 0.33.0-alpha: package.sh checks this line, so update the notes with every version -->
 ### New in {VERSION}
-- **Tinkerie web keeps everyone's work apart.** There are no accounts and no server: each person's work stays in their own browser. Now each tab and each app keeps to itself too:
-  - every open tab gets its own random id, claimed while it's open, so a duplicated tab can never talk to another tab's app;
-  - each app has its own part of the browser's storage and cookies (as the desktop apps do), so apps never see or overwrite each other's settings or autosaves;
-  - opening the same app in a second tab shows a warning, since both save to the same files;
-  - for shared computers: **Clear my data** in each app's Files, and **Clear all my Tinkerie web data** on the Tinkerie web page (files, settings and device permissions).
-- Also in 0.32.0: Fixie explains error logs from Windows, macOS, Linux, Raspberry Pi OS and Android, with no AI and no internet.
+- **Flashie can make PC install drives.** The Write image tab has a new "PC (Intel / AMD, 64-bit)" choice:
+  - Linux for PCs: Ubuntu, Debian, Fedora, Linux Mint, Arch, openSUSE, Pop!_OS, Kali, Rocky, AlmaLinux and Alpine, found live from each project's own site and checked against its published checksum;
+  - Windows 11 and 10: Flashie asks Microsoft for the official ISO in your language and turns it into a UEFI USB installer. If Microsoft refuses the automatic download on your connection, download the ISO in your browser and pick it with "Use my own image file".
+- **Makie has Gridfinity**: bins and baseplates, with magnet holes, stacking lips and dividers.
+- Also in 0.32.1: Tinkerie web keeps every tab and app's work apart, with Clear my data buttons for shared computers.
 
 Licensed under GPL-3.0-or-later.
 
