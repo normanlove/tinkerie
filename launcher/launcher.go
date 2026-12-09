@@ -24,7 +24,7 @@ import (
 )
 
 // Version is the suite version shown in the launcher.
-const Version = "0.33.0-alpha"
+const Version = "0.34.0-alpha"
 
 // App describes one tile in the launcher.
 type App struct {
@@ -55,8 +55,13 @@ var Apps = []App{
 var limits = map[string]map[string]string{
 	"linux": {
 		"scopie": "PicoScope: not on Linux yet",
+		"drivie": "Lists hardware only: installing drivers is Windows-only",
+	},
+	"darwin": {
+		"drivie": "Lists hardware only: installing drivers is Windows-only",
 	},
 	"android": {
+		"drivie":  "Windows only (shows a demo here)",
 		"meterie": "USB-serial meters and Camera mode on Android",
 		"flashie": "Compiling Arduino code needs a computer",
 	},

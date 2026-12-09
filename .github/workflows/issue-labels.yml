@@ -19,7 +19,7 @@ jobs:
             const app = field('App');
             const where = field('Where were you using it\\?');
             const want = [];
-            const m = app.match(/^(Wirie|Makie|Tunie|Flashie|Scopie|Meterie|Probie|Codie|Fixie)\b/);
+            const m = app.match(/^(Wirie|Makie|Tunie|Flashie|Scopie|Meterie|Probie|Codie|Fixie|Drivie)\b/);
             if (m) want.push('app: ' + m[1].toLowerCase());
             else if (/launcher/i.test(app)) want.push('app: launcher');
             else if (/website/i.test(app)) want.push('website');

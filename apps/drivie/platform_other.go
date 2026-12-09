@@ -1,4 +1,4 @@
-//go:build !windows
+//go:build !windows && !js
 
 // Drivie on Linux, Raspberry Pi OS and macOS: the window comes from
 // shared/appwindow. Drivie only lists hardware here (driver downloads are

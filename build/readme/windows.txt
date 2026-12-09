@@ -12,11 +12,13 @@ Everything, in every app. Every app has teaching mode: point at anything to see 
 F2 turns it off.
 
 New in {VERSION}:
-- Flashie makes PC install drives: Linux (Ubuntu, Debian, Fedora, Mint,
-  Arch and more, checksum-checked) and Windows 11/10 from Microsoft.
-- Makie has Gridfinity bins and baseplates.
+- New app: Drivie, a driver checker and updater for Windows. One click
+  installs missing and old drivers from Windows Update, and the restart
+  is left to you.
 
 Also in recent alpha builds:
+- 0.33.0-alpha: Flashie makes PC install drives (Linux, Windows 11/10);
+  Makie has Gridfinity bins and baseplates.
 - 0.32.1-alpha: Tinkerie web keeps every tab, app and person's work separate.
 - 0.32.0-alpha: Fixie explains error logs (Windows, macOS, Linux, Android).
 - 0.31.0-alpha: Every app runs in Chrome or Edge too (Tinkerie web).

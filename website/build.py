@@ -194,7 +194,7 @@ def build_index():
       <span>{svg("systems")}Windows, Mac, Linux, Raspberry Pi</span>
     </div>
   </div>
-  <figure><div class="shot"><span class="tag">The launcher</span><button class="zoom" type="button" data-full="img/shots/launcher.webp" data-caption="The Tinkerie launcher: pick an app to start it." aria-label="Enlarge the launcher screenshot"><img src="img/shots/launcher.webp" alt="The Tinkerie launcher listing all nine apps" width="1470" height="960"></button></div>
+  <figure><div class="shot"><span class="tag">The launcher</span><button class="zoom" type="button" data-full="img/shots/launcher.webp" data-caption="The Tinkerie launcher: pick an app to start it." aria-label="Enlarge the launcher screenshot"><img src="img/shots/launcher.webp" alt="The Tinkerie launcher listing the apps" width="1470" height="960"></button></div>
   <figcaption>Open Tinkerie, pick an app. Each one runs in its own window.</figcaption></figure>
 </div></section>
 
@@ -203,7 +203,7 @@ def build_index():
 </div></section>
 
 <section class="band alt" id="apps"><div class="wrap">
-  <div class="head"><div><span class="label">Nine apps</span><h2>What's in the box</h2><p>Each app has its own page with screenshots, a getting-started guide and everything it can do.</p></div></div>
+  <div class="head"><div><span class="label">Ten apps</span><h2>What's in the box</h2><p>Each app has its own page with screenshots, a getting-started guide and everything it can do.</p></div></div>
   <div class="apps">{cards}</div>
 </div></section>
 

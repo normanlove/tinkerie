@@ -612,6 +612,52 @@ APPS = [
     callouts=[("info", "Fixie is a guide, not a guarantee. If a step feels unsafe, stop: a repair shop can take it from where you got to, and your report shows them what you've checked.")],
     pairs=[("meterie", "Show your multimeter's readings on the computer and log them over time."), ("scopie", "Follow a signal through a circuit with an oscilloscope.")],
   ),
+  dict(
+    id="drivie", needshort="A Windows PC", name="Drivie", ver="0.1.0-alpha", color="#38bdf8", icon="drivie.svg",
+    tagline="Find missing and out-of-date drivers, and fix them all in one click.",
+    short="A driver checker for Windows: lists every device, then installs missing and old drivers in one click.",
+    need="A Windows 10 or 11 PC (other systems just list hardware)",
+    plain=("In plain words",
+           "Windows runs every part of your computer, from the graphics card to the mouse, through small programs called drivers. "
+           "When one is missing or out of date, things stop working or run badly. Drivie lists every device and peripheral connected to "
+           "your computer and shows which ones need a driver. One button then downloads and installs all of them from Windows Update. "
+           "It makes a restore point first, and it never restarts your computer: you choose when, after the whole job is done."),
+    chips=["Scans every device", "One-click update", "Restore point first", "No automatic restart", "Windows Update drivers only", "Demo mode"],
+    firsts=[
+      ("Open Drivie", "Windows asks once for permission to make changes, because installing drivers needs it. Choose Yes."),
+      ("Look at the scan", "Your devices appear grouped by type. Yellow means an update is available, red means no driver."),
+      ("Press Update all drivers", "Drivie downloads and installs each driver in turn. Stop after this one finishes the current one and skips the rest."),
+      ("Restart when you like", "If a driver needs a restart, Drivie says so and waits. Restart now starts a 60 second countdown you can cancel."),
+    ],
+    shots=[
+      ("drivie-scan", "The scan: every device and peripheral, with what needs a driver."),
+      ("drivie-install", "One click: each driver downloads and installs in turn, with progress."),
+      ("drivie-done", "Finished: the restart is left to you."),
+    ],
+    features=[
+      ("Scan", "Everything plugged in or built in.", [
+        "Graphics, sound, network, Bluetooth, USB, monitors, cameras, printers, drives and more",
+        "Shows each device's driver version, date and maker",
+        "Marks devices that are OK, out of date, missing a driver or faulty, and says why",
+        "Filter to connected devices, devices needing attention, or all hardware, and search by name",
+        "Save the list as a text report to keep or send to a helper",
+      ]),
+      ("One click", "Update everything at once.", [
+        "Asks Windows Update for newer and missing drivers: the signed ones Microsoft and the makers publish",
+        "Makes a System Restore point first, so it can be undone",
+        "Downloads and installs one driver at a time, with progress, and carries on if one fails",
+        "Checks again afterwards and tells you what is still missing, with its hardware ID",
+      ]),
+      ("You choose the restart", "Never automatic.", [
+        "Drivie never restarts the computer by itself, in the middle or at the end",
+        "When it's all finished it lists which drivers need a restart",
+        "Restart now gives a 60 second countdown that you can cancel, or just restart later",
+      ]),
+    ],
+    table=None,
+    callouts=[("info", "Drivie installs drivers only on Windows. On Linux, Mac and Raspberry Pi it lists hardware, and Tinkerie web shows a demo PC. Devices Windows Update has no driver for stay marked, and Drivie shows the hardware ID so you can look for the maker's driver.")],
+    pairs=[("flashie", "Writes the Windows installer to a USB drive when you need a fresh start."), ("fixie", "Repair guide for when a device still won't work.")],
+  ),
 ]
 
 APP = {a["id"]: a for a in APPS}

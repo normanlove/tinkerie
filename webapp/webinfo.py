@@ -108,9 +108,13 @@ APPS = {
     differs=['Readings are typed in; reports are downloaded'],
     missing=['Scan this computer (Error logs): a web page can’t read the computer’s own logs; save one (the tab shows how) and open it',
              'Taking readings straight from Meterie, Scopie and Probie, and opening them from a step: the web versions can’t reach each other']),
+  'drivie': dict(title='Drivie', desc='Finds missing and out-of-date Windows drivers, and installs them in one click', devices=[],
+    works=['The whole interface, with a made-up demo PC: scan, device list and filters, the one-click Update all drivers run, progress, and the restart choice'],
+    differs=['Everything is a demonstration: nothing is installed and nothing is restarted'],
+    missing=['Scanning this computer’s real devices and installing real drivers: a web page can’t do either. Use the Windows desktop app']),
 }
 
-ORDER = ['wirie', 'makie', 'tunie', 'flashie', 'scopie', 'meterie', 'probie', 'codie', 'fixie']
+ORDER = ['wirie', 'makie', 'tunie', 'flashie', 'scopie', 'meterie', 'probie', 'codie', 'fixie', 'drivie']
 
 # Everything in the web versions, whatever the app.
 ALL = ['Nothing is installed and nothing is uploaded: the app runs in the page, on your computer',

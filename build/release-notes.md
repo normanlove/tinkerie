@@ -10,13 +10,15 @@ Free maker tools by **nrmluvdev**: Wirie, Makie, Tunie, Flashie, Scopie, Meterie
 
 Each package has a *READ ME FIRST.txt*.
 
-<!-- release notes for 0.33.0-alpha: package.sh checks this line, so update the notes with every version -->
+<!-- release notes for 0.34.0-alpha: package.sh checks this line, so update the notes with every version -->
 ### New in {VERSION}
-- **Flashie can make PC install drives.** The Write image tab has a new "PC (Intel / AMD, 64-bit)" choice:
-  - Linux for PCs: Ubuntu, Debian, Fedora, Linux Mint, Arch, openSUSE, Pop!_OS, Kali, Rocky, AlmaLinux and Alpine, found live from each project's own site and checked against its published checksum;
-  - Windows 11 and 10: Flashie asks Microsoft for the official ISO in your language and turns it into a UEFI USB installer. If Microsoft refuses the automatic download on your connection, download the ISO in your browser and pick it with "Use my own image file".
-- **Makie has Gridfinity**: bins and baseplates, with magnet holes, stacking lips and dividers.
-- Also in 0.32.1: Tinkerie web keeps every tab and app's work apart, with Clear my data buttons for shared computers.
+- **New app: Drivie**, a driver checker and updater for Windows.
+  - It scans the computer and lists every device and peripheral with its driver, and marks the ones whose drivers are missing, faulty or out of date.
+  - One button, **Update all drivers**, makes a System Restore point, then downloads and installs every driver Windows Update offers, one at a time, and checks again.
+  - It never restarts the computer by itself. When everything is finished it tells you which drivers need a restart, and *Restart now* (a 60 second countdown you can cancel) is up to you.
+  - Drivers come only from Windows Update. On Linux, Mac and Raspberry Pi Drivie lists hardware only, and Tinkerie web shows a demo PC.
+  - Drivie is brand new and has had little testing on real Windows PCs: please [report anything odd](https://github.com/normanlove/tinkerie/issues).
+- Also in 0.33.0: Flashie makes PC install drives (Linux distributions, Windows 11 and 10), and Makie has Gridfinity bins and baseplates.
 
 Licensed under GPL-3.0-or-later.
 

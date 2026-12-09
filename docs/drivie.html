@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drivie · Tinkerie</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Drivie: A driver checker for Windows: lists every device, then installs missing and old drivers in one click. Part of Tinkerie, free maker tools by nrmluvdev.">
+<meta property="og:title" content="Drivie · Tinkerie">
+<meta property="og:description" content="Drivie: A driver checker for Windows: lists every device, then installs missing and old drivers in one click. Part of Tinkerie, free maker tools by nrmluvdev.">
+<link rel="icon" href="img/icons/tinkerie.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500;700&family=Unbounded:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div style="--app:#38bdf8">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="img/icons/tinkerie.png" alt="">Tinkerie</a>
+  <nav class="nav" aria-label="Main">
+    <div class="apps-menu"><button type="button" aria-expanded="false" aria-haspopup="true">Apps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="menu"><a href="wirie.html"><img src="img/icons/wirie.png" alt=""><span><b>Wirie</b><small>Design circuit boards and custom keyboards</small></span></a><a href="makie.html"><img src="img/icons/makie.png" alt=""><span><b>Makie</b><small>A Tinkercad-style 3D designer with threads</small></span></a><a href="tunie.html"><img src="img/icons/tunie.png" alt=""><span><b>Tunie</b><small>Print a test</small></span></a><a href="flashie.html"><img src="img/icons/flashie.svg" alt=""><span><b>Flashie</b><small>Flash ESP32</small></span></a><a href="scopie.html"><img src="img/icons/scopie.png" alt=""><span><b>Scopie</b><small>A friendly oscilloscope app for Hantek</small></span></a><a href="meterie.html"><img src="img/icons/meterie.png" alt=""><span><b>Meterie</b><small>Connect your multimeter to show huge readings</small></span></a><a href="probie.html"><img src="img/icons/probie.svg" alt=""><span><b>Probie</b><small>A serial monitor with a live plotter</small></span></a><a href="codie.html"><img src="img/icons/codie.svg" alt=""><span><b>Codie</b><small>A code explainer for 20+ languages</small></span></a><a href="fixie.html"><img src="img/icons/fixie.svg" alt=""><span><b>Fixie</b><small>A repair guide down to component level: quick checks</small></span></a><a href="drivie.html"><img src="img/icons/drivie.svg" alt=""><span><b>Drivie</b><small>A driver checker for Windows: lists every device</small></span></a><a class="menu-start" href="start.html">Getting started guide →</a></div></div>
+    <a class="hide-s" href="start.html">Getting started</a>
+    <a class="hide-s" href="https://tinkerie.net/web/">Use in browser</a>
+    <a class="hide-s" href="feedback.html">Report a bug</a>
+    <a class="hide-s" href="about.html">About Tinkerie</a>
+    <a class="hide-s" href="https://github.com/normanlove/tinkerie">GitHub</a>
+    <a class="btn btn-go" href="index.html#download" aria-label="Download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg><span class="lbl">Download</span></a>
+    <button class="theme" id="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
+  </nav>
+</div></header>
+<main id="main">
+<div class="ruler" aria-hidden="true"></div>
+<section class="app-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="You are here"><a href="index.html">Tinkerie</a><span aria-hidden="true">›</span><a href="index.html#apps">Apps</a><span aria-hidden="true">›</span><span>Drivie</span></nav>
+  <div class="grid">
+    <div>
+      <div class="app-title"><img src="img/icons/drivie.svg" alt=""><div><h1>Drivie</h1><span class="ver">Version 0.1.0-alpha · in Tinkerie 0.34.0-alpha</span><span class="alpha-pill">Alpha</span></div></div>
+      <p class="lead">Find missing and out-of-date drivers, and fix them all in one click.</p>
+      <div class="plain"><span class="label">In plain words</span><p>Windows runs every part of your computer, from the graphics card to the mouse, through small programs called drivers. When one is missing or out of date, things stop working or run badly. Drivie lists every device and peripheral connected to your computer and shows which ones need a driver. One button then downloads and installs all of them from Windows Update. It makes a restore point first, and it never restarts your computer: you choose when, after the whole job is done.</p></div>
+      <div class="chips"><span class="chip">Scans every device</span><span class="chip">One-click update</span><span class="chip">Restore point first</span><span class="chip">No automatic restart</span><span class="chip">Windows Update drivers only</span><span class="chip">Demo mode</span></div>
+      <div class="hero" style="padding:0"><div class="cta"><a class="btn btn-go" href="index.html#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Download Tinkerie</a><a class="btn btn-line" href="https://tinkerie.net/web/drivie/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>Open in your browser</a><a class="btn btn-line" href="#first">First five minutes</a></div><p class="osnote">You'll need: A Windows 10 or 11 PC (other systems just list hardware). <a href="#web">What the browser version can and can't do</a>.</p></div>
+    </div>
+    <figure><div class="shot"><span class="tag">Drivie</span><button class="zoom" type="button" data-full="img/shots/drivie-scan.webp" data-caption="The scan: every device and peripheral, with what needs a driver." aria-label="Enlarge: The scan: every device and peripheral, with what needs a driver."><img src="img/shots/drivie-scan.webp" alt="The scan: every device and peripheral, with what needs a driver." width="1440" height="900"></button></div><figcaption>The scan: every device and peripheral, with what needs a driver.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band alt" id="first"><div class="wrap">
+  <div class="head"><div><span class="label">Your first five minutes</span><h2>Try this first</h2></div></div>
+  <ol class="firsts"><li><h3>Open Drivie</h3><p>Windows asks once for permission to make changes, because installing drivers needs it. Choose Yes.</p></li><li><h3>Look at the scan</h3><p>Your devices appear grouped by type. Yellow means an update is available, red means no driver.</p></li><li><h3>Press Update all drivers</h3><p>Drivie downloads and installs each driver in turn. Stop after this one finishes the current one and skips the rest.</p></li><li><h3>Restart when you like</h3><p>If a driver needs a restart, Drivie says so and waits. Restart now starts a 60 second countdown you can cancel.</p></li></ol>
+</div></section>
+
+<section class="band"><div class="wrap"><div class="head"><div><span class="label">Screenshots</span><h2>A closer look</h2><p>Click any picture to see it bigger.</p></div></div><div class="thumbs"><figure><div class="shot"><button class="zoom" type="button" data-full="img/shots/drivie-install.webp" data-caption="One click: each driver downloads and installs in turn, with progress." aria-label="Enlarge: One click: each driver downloads and installs in turn, with progress."><img src="img/shots/drivie-install-sm.webp" alt="One click: each driver downloads and installs in turn, with progress." width="720" height="450" loading="lazy"></button></div><figcaption>One click: each driver downloads and installs in turn, with progress.</figcaption></figure><figure><div class="shot"><button class="zoom" type="button" data-full="img/shots/drivie-done.webp" data-caption="Finished: the restart is left to you." aria-label="Enlarge: Finished: the restart is left to you."><img src="img/shots/drivie-done-sm.webp" alt="Finished: the restart is left to you." width="720" height="450" loading="lazy"></button></div><figcaption>Finished: the restart is left to you.</figcaption></figure></div></div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><div><span class="label">Everything it does</span><h2>Features</h2></div></div>
+  <div class="features"><div class="feature"><h3>Scan</h3><p>Everything plugged in or built in.</p><ul><li>Graphics, sound, network, Bluetooth, USB, monitors, cameras, printers, drives and more</li><li>Shows each device&#x27;s driver version, date and maker</li><li>Marks devices that are OK, out of date, missing a driver or faulty, and says why</li><li>Filter to connected devices, devices needing attention, or all hardware, and search by name</li><li>Save the list as a text report to keep or send to a helper</li></ul></div><div class="feature"><h3>One click</h3><p>Update everything at once.</p><ul><li>Asks Windows Update for newer and missing drivers: the signed ones Microsoft and the makers publish</li><li>Makes a System Restore point first, so it can be undone</li><li>Downloads and installs one driver at a time, with progress, and carries on if one fails</li><li>Checks again afterwards and tells you what is still missing, with its hardware ID</li></ul></div><div class="feature"><h3>You choose the restart</h3><p>Never automatic.</p><ul><li>Drivie never restarts the computer by itself, in the middle or at the end</li><li>When it&#x27;s all finished it lists which drivers need a restart</li><li>Restart now gives a 60 second countdown that you can cancel, or just restart later</li></ul></div></div>
+</div></section>
+
+
+
+<section class="band" id="web"><div class="wrap">
+  <div class="head"><div><span class="label">Tinkerie web</span><h2>Drivie in your browser</h2><p>Nothing to download or install: Drivie runs in the page, on your own computer. There are no accounts and no server, so what you make stays in your browser and nobody else can see it. Made for Chrome or Edge on a computer (Windows, Mac, Linux or Chromebook).</p></div>
+  <a class="btn btn-go" href="https://tinkerie.net/web/drivie/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>Open Drivie in your browser</a></div>
+  <div class="webcols"><div class="webcol yes"><h3>Works the same</h3><ul><li>The whole interface, with a made-up demo PC: scan, device list and filters, the one-click Update all drivers run, progress, and the restart choice</li></ul></div><div class="webcol mid"><h3>Works, but differently</h3><ul><li>Everything is a demonstration: nothing is installed and nothing is restarted</li></ul></div><div class="webcol no"><h3>Desktop app only</h3><ul><li>Scanning this computer’s real devices and installing real drivers: a web page can’t do either. Use the Windows desktop app</li></ul></div></div>
+</div></section>
+
+<section class="band alt"><div class="wrap stack">
+  <div class="head" style="margin:0"><div><span class="label">Before you start</span><h2>Good to know</h2></div></div><div class="stack"><div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-9.5v.5"/></svg><p>Drivie installs drivers only on Windows. On Linux, Mac and Raspberry Pi it lists hardware, and Tinkerie web shows a demo PC. Devices Windows Update has no driver for stay marked, and Drivie shows the hardware ID so you can look for the maker&#x27;s driver.</p></div></div>
+  <div class="head" style="margin:30px 0 0"><div><span class="label">Works well with</span><h2>Pairs nicely with</h2></div></div>
+  <div class="pairs"><a class="pair" href="flashie.html"><img src="img/icons/flashie.svg" alt=""><div><b>Flashie</b><p>Writes the Windows installer to a USB drive when you need a fresh start.</p></div></a><a class="pair" href="fixie.html"><img src="img/icons/fixie.svg" alt=""><div><b>Fixie</b><p>Repair guide for when a device still won&#x27;t work.</p></div></a></div>
+  <nav class="pager" aria-label="Other apps" style="margin-top:30px">
+    <a href="fixie.html"><span class="muted">← Previous app</span><b>Fixie</b></a>
+    <a href="wirie.html"><span class="muted">Next app →</span><b>Wirie</b></a>
+  </nav>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="stack">
+    <a class="brand" href="index.html"><img src="img/icons/tinkerie.png" alt="">Tinkerie</a>
+    <p>Free maker tools, designed and created by <b>nrmluvdev</b>. Version 0.34.0-alpha: Tinkerie is in alpha.</p>
+    <p>Free software under the GNU GPL, version 3 or later. It comes with no warranty.</p>
+  </div>
+  <div><h4>The apps</h4><ul><li><a href="wirie.html">Wirie</a></li><li><a href="makie.html">Makie</a></li><li><a href="tunie.html">Tunie</a></li><li><a href="flashie.html">Flashie</a></li><li><a href="scopie.html">Scopie</a></li><li><a href="meterie.html">Meterie</a></li><li><a href="probie.html">Probie</a></li><li><a href="codie.html">Codie</a></li><li><a href="fixie.html">Fixie</a></li><li><a href="drivie.html">Drivie</a></li></ul></div>
+  <div><h4>Help and source</h4><ul>
+    <li><a href="start.html">Getting started</a></li>
+    <li><a href="about.html">About Tinkerie</a></li>
+    <li><a href="index.html#faq">Questions</a></li>
+    <li><a href="https://github.com/normanlove/tinkerie/releases">All downloads</a></li>
+    <li><a href="https://github.com/normanlove/tinkerie">Source code on GitHub</a></li>
+    <li><a href="https://tinkerie.net/web/">Tinkerie web (in your browser)</a></li>
+    <li><a href="feedback.html">Report a bug or ask for a feature</a></li>
+    <li><a href="https://github.com/normanlove/tinkerie/issues">Open reports and ideas</a></li>
+    <li><a href="code-signing.html">Code signing policy</a></li>
+  </ul></div>
+</div></footer>
+<script src="site.js"></script>
+</div>
+</body>
+</html>
