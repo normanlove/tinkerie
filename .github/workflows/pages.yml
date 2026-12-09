@@ -1,13 +1,19 @@
 # Publishes tinkerie.net: the website (docs/, made by website/build.py) and
 # Tinkerie web (every app, built from this same source by webapp/build.py) at
-# tinkerie.net/web/. Runs on every push to main, so the web versions always
-# match the desktop apps. Made by nrmluvdev.
+# tinkerie.net/web/.
 #
-# GitHub Pages must use "GitHub Actions" as its source (Settings → Pages).
+# It runs AFTER the Release workflow has finished for the same commit, so the
+# download links on the site (which carry the version from build.sh) never point
+# at a release that doesn't exist yet. Run it by hand from the Actions tab to
+# republish the site without a release. Made by nrmluvdev.
+#
+# GitHub Pages must use "GitHub Actions" as its source (Settings -> Pages).
 name: Website and Tinkerie web
 
 on:
-  push:
+  workflow_run:
+    workflows: ["Release"]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 
@@ -22,9 +28,12 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
       - uses: actions/setup-go@v5
         with:
           go-version-file: go.mod
