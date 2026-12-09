@@ -48,6 +48,7 @@ var Apps = []App{
 	{"probie", "Probie", "Serial monitor and logic analyser that explains captures in plain words: its own, and Scopie's and Meterie's", "0.8.3-alpha", "probie.svg", "", false},
 	{"codie", "Codie", "Code explainer: what each line of code does and why", "0.5.0-alpha", "codie.svg", "", false},
 	{"fixie", "Fixie", "Repair guide: quick checks, board-level fault finding and your own builds, using Meterie, Scopie and Probie", "0.5.0-alpha", "fixie.svg", "", false},
+	{"drivie", "Drivie", "Driver checker: finds every device and peripheral, then downloads and installs missing and out-of-date Windows drivers in one click", "0.1.0-alpha", "drivie.svg", "", false},
 }
 
 // What each app can't do yet on this system (see PORTING.md).

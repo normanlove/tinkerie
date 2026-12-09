@@ -17,6 +17,7 @@ import (
 	"tinkerie/shared/droid"
 
 	"tinkerie/apps/codie"
+	"tinkerie/apps/drivie"
 	"tinkerie/apps/fixie"
 	"tinkerie/apps/flashie"
 	"tinkerie/apps/makie"
@@ -39,6 +40,7 @@ var mains = map[string]func(){
 	"meterie": meterie.Main,
 	"codie":   codie.Main,
 	"fixie":   fixie.Main,
+	"drivie":  drivie.Main,
 }
 
 func main() {
