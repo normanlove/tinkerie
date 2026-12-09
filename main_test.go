@@ -35,7 +35,7 @@ func TestEveryLauncherAppRuns(t *testing.T) {
 		}
 	}
 	// old names kept so earlier shortcuts still work
-	aliases := map[string]bool{"tracie": true}
+	aliases := map[string]bool{"tracie": true, "drivie": true}
 	n := 0
 	for k := range mains {
 		if !aliases[k] {

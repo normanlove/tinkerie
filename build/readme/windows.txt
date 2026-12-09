@@ -12,11 +12,13 @@ Everything, in every app. Every app has teaching mode: point at anything to see 
 F2 turns it off.
 
 New in {VERSION}:
-- New app: Drivie, a driver checker and updater for Windows. One click
-  installs missing and old drivers from Windows Update, and the restart
-  is left to you.
+- Drivie is now Updatie, with a System update tab: finds why Windows is stuck
+  on an old version (21H2...), fixes it, and fetches the update. Also Linux
+  and macOS updates. The restart is always left to you.
+- Fixed: Drivers installed nothing on some PCs (a Surface Go 3).
 
 Also in recent alpha builds:
+- 0.34.0-alpha: New app Drivie, a driver updater for Windows (now Updatie).
 - 0.33.0-alpha: Flashie makes PC install drives (Linux, Windows 11/10);
   Makie has Gridfinity bins and baseplates.
 - 0.32.1-alpha: Tinkerie web keeps every tab, app and person's work separate.

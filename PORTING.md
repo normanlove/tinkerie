@@ -46,7 +46,7 @@ Each app runs in its own process (`Tinkerie --app NAME`), so apps never share gl
 | **Scopie** | Everything, USB scopes included (`usb_usbfs.go` uses `shared/usb`); PicoScope on Mac through Pico's libraries (`pico_darwin.go`) | PicoScope on Linux (needs cgo to call libps*.so) |
 | **Flashie** | Everything: serial boards, Pico drives (`platform_unix.go`) and image writing (`disks_*.go`) | none |
 | **Probie** | Everything; the logic analyser through `usb_usbfs.go` | none |
-| **Drivie** | Hardware list only (`sysfs_other.go` reads /sys); driver downloads and installs are Windows-only (`backend_windows.go`, Windows Update Agent through PowerShell) | the whole install side is Windows by nature |
+| **Updatie** | Hardware list only (`sysfs_other.go` reads /sys); driver downloads and installs are Windows-only (`backend_windows.go`, Windows Update Agent through PowerShell) | the whole install side is Windows by nature |
 | **Meterie** | Everything: its window (`web_front.go`), serial meters (`platform_unix.go`), HID cables (`hid_ports.go` with `hid_linux.go` hidraw / `hid_darwin_iokit.go`), Bluetooth (`ble_linux.go` BlueZ / `ble_darwin.go` CoreBluetooth) and Camera mode (`camera_page.go`: the window's getUserMedia sends JPEG frames) | none |
 
 ### Meterie's window on Linux and macOS
@@ -69,7 +69,7 @@ Each app serves its window from its own local port (127.0.0.1 only). They must n
 | Probie | 47822 | the same |
 | Codie | 47824 | the same as Makie |
 | Fixie | 47825 | the same as Makie |
-| Drivie | 47826 | the same as Makie |
+| Updatie | 47826 | the same as Makie |
 | Meterie | 47823 (suite link, for other apps to read the meter) | any free port, written to `%APPDATA%\nrmluvdev\suite\meterie.json` |
 | Scopie | 47831 | the same as Makie |
 | Flashie, launcher | any free port | |

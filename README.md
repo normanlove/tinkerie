@@ -47,7 +47,7 @@ Double-click `Tinkerie.exe` to open the launcher and pick an app. Each app opens
 | **Probie** | Serial monitor and logic analyser, with an Explain tab that explains captures in plain words (its own, and Scopie's and Meterie's). Probie was called Tracie before 0.11 | 0.8.3-alpha |
 | **Codie** | Code explainer: paste code and see what each line does and why, in 20+ languages (including Windows Go and the BASIC of the C64, ZX Spectrum and BBC Micro), with a game-development section and a Game school | 0.5.0-alpha |
 | **Fixie** | Repair guide down to component level, to keep old tech out of e-waste: quick checks for any device, board-level fault finding section by section, troubleshooting your own builds, and tests for 25 kinds of part, with drawings of parts, probe hookups and expected waveforms, reference calculators, and steps that open Meterie, Scopie, Probie, Flashie and Wirie and take readings straight from them; refuses dangerous devices like microwaves, ovens and heaters | 0.5.0-alpha |
-| **Drivie** | Driver checker and updater for Windows: scans the computer, lists every device and peripheral, and finds missing and out-of-date drivers. One click downloads and installs them all from Windows Update (after a System Restore point) and leaves the restart until the end, and up to you | 0.1.0-alpha |
+| **Updatie** | Driver and system updater: lists every device and installs missing and out-of-date Windows drivers in one click, and gets the Windows version, Linux release or macOS update you are being kept waiting for. The restart is always left to you | 0.2.0-alpha |
 
 Every app's own guide is its `README.md` in `apps\<name>\`.
 

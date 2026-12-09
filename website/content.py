@@ -613,49 +613,55 @@ APPS = [
     pairs=[("meterie", "Show your multimeter's readings on the computer and log them over time."), ("scopie", "Follow a signal through a circuit with an oscilloscope.")],
   ),
   dict(
-    id="drivie", needshort="A Windows PC", name="Drivie", ver="0.1.0-alpha", color="#38bdf8", icon="drivie.svg",
-    tagline="Find missing and out-of-date drivers, and fix them all in one click.",
-    short="A driver checker for Windows: lists every device, then installs missing and old drivers in one click.",
-    need="A Windows 10 or 11 PC (other systems just list hardware)",
+    id="updatie", needshort="Windows, Linux or Mac", name="Updatie", ver="0.2.0-alpha", color="#38bdf8", icon="updatie.svg",
+    tagline="Fix missing drivers, and get the Windows, Linux or macOS update you are being kept waiting for.",
+    short="Installs missing and old Windows drivers in one click, and fetches the newest Windows, Linux or macOS version without waiting for it to be offered.",
+    need="Windows 10 or 11 for drivers; Windows, Linux or a Mac for system updates",
     plain=("In plain words",
-           "Windows runs every part of your computer, from the graphics card to the mouse, through small programs called drivers. "
-           "When one is missing or out of date, things stop working or run badly. Drivie lists every device and peripheral connected to "
-           "your computer and shows which ones need a driver. One button then downloads and installs all of them from Windows Update. "
-           "It makes a restore point first, and it never restarts your computer: you choose when, after the whole job is done."),
-    chips=["Scans every device", "One-click update", "Restore point first", "No automatic restart", "Windows Update drivers only", "Demo mode"],
+           "Updatie has two tabs. Drivers lists every device and peripheral connected to your computer and shows which need a driver, then installs the missing and out-of-date ones from Windows Update in one click. "
+           "System update finds out which version of Windows, Linux or macOS you have and installs the newest one without waiting for it to be offered. "
+           "If you are stuck on an old Windows version such as 21H2, it shows what is holding the update back (a locked version number, delayed feature updates, a switched-off update service), removes those on request, "
+           "and then fetches the update. It makes a restore point or backup first where it can, and it never restarts your computer: you choose when."),
+    chips=["Scans every device", "One-click drivers", "Gets stuck Windows updates moving", "Linux release upgrades", "macOS updates", "No automatic restart", "Demo mode"],
     firsts=[
-      ("Open Drivie", "Windows asks once for permission to make changes, because installing drivers needs it. Choose Yes."),
-      ("Look at the scan", "Your devices appear grouped by type. Yellow means an update is available, red means no driver."),
-      ("Press Update all drivers", "Drivie downloads and installs each driver in turn. Stop after this one finishes the current one and skips the rest."),
-      ("Restart when you like", "If a driver needs a restart, Drivie says so and waits. Restart now starts a 60 second countdown you can cancel."),
+      ("Open Updatie", "Windows asks once for permission to make changes, because installing needs it. Choose Yes."),
+      ("Drivers tab", "Your devices appear grouped by type. Press Update all drivers to install every missing and old driver."),
+      ("System update tab", "See your version, what is holding updates back, and the ways to update. Press Fix all of these, then Update now."),
+      ("Restart when you like", "If an update needs a restart, Updatie says so and waits. Restart now starts a countdown you can cancel."),
     ],
     shots=[
-      ("drivie-scan", "The scan: every device and peripheral, with what needs a driver."),
-      ("drivie-install", "One click: each driver downloads and installs in turn, with progress."),
-      ("drivie-done", "Finished: the restart is left to you."),
+      ("updatie-system", "System update: this PC is stuck on Windows 11 21H2, and Updatie shows exactly why."),
+      ("updatie-scan", "Drivers: every device and peripheral, with what needs a driver."),
+      ("updatie-install", "One click: each update downloads and installs in turn, with progress."),
+      ("updatie-done", "Finished: the restart is left to you."),
     ],
     features=[
-      ("Scan", "Everything plugged in or built in.", [
-        "Graphics, sound, network, Bluetooth, USB, monitors, cameras, printers, drives and more",
-        "Shows each device's driver version, date and maker",
+      ("Drivers", "Everything plugged in or built in.", [
+        "Graphics, sound, network, Bluetooth, USB, monitors, cameras, printers, drives and more, with each driver's version and date",
         "Marks devices that are OK, out of date, missing a driver or faulty, and says why",
-        "Filter to connected devices, devices needing attention, or all hardware, and search by name",
-        "Save the list as a text report to keep or send to a helper",
+        "One click installs the signed drivers Windows Update offers, after a System Restore point, one at a time",
+        "Plain-words explanations of Windows Update error codes, and a Save log button to send to a helper",
       ]),
-      ("One click", "Update everything at once.", [
-        "Asks Windows Update for newer and missing drivers: the signed ones Microsoft and the makers publish",
-        "Makes a System Restore point first, so it can be undone",
-        "Downloads and installs one driver at a time, with progress, and carries on if one fails",
-        "Checks again afterwards and tells you what is still missing, with its hardware ID",
+      ("Windows versions", "For a PC stuck on an old version.", [
+        "Shows your version, build and when Microsoft stopped security updates for it",
+        "Finds what is holding updates back: a locked target version, delayed feature updates, paused updates, an internal update server, disabled update services, low disk space",
+        "Removes those on request, saving each setting to a .reg file first so it can be put back",
+        "Checks the Windows 11 requirements, and never bypasses them",
+        "Fetches the update through Windows Update, or through Microsoft's own Installation Assistant, which it checks is signed by Microsoft",
+      ]),
+      ("Linux and macOS", "Packages and whole releases.", [
+        "Linux: package updates with apt, dnf, zypper or pacman",
+        "Release upgrades: Ubuntu's own upgrader, Debian's documented steps (with an /etc/apt backup), and Fedora's offline upgrade",
+        "macOS: software updates, and Apple's full installer for the next macOS, opened for you to continue",
       ]),
       ("You choose the restart", "Never automatic.", [
-        "Drivie never restarts the computer by itself, in the middle or at the end",
-        "When it's all finished it lists which drivers need a restart",
-        "Restart now gives a 60 second countdown that you can cancel, or just restart later",
+        "Updatie never restarts the computer by itself, in the middle or at the end",
+        "When it's all finished it lists what needs a restart",
+        "Restart now gives a countdown that you can cancel, or just restart later",
       ]),
     ],
     table=None,
-    callouts=[("info", "Drivie installs drivers only on Windows. On Linux, Mac and Raspberry Pi it lists hardware, and Tinkerie web shows a demo PC. Devices Windows Update has no driver for stay marked, and Drivie shows the hardware ID so you can look for the maker's driver.")],
+    callouts=[("info", "Drivers install on Windows only; on Linux and Mac that tab lists hardware. Updatie doesn't get around Microsoft's hardware requirements for Windows 11. Tinkerie web shows a demo PC, because a web page can't change your system.")],
     pairs=[("flashie", "Writes the Windows installer to a USB drive when you need a fresh start."), ("fixie", "Repair guide for when a device still won't work.")],
   ),
 ]

@@ -10,15 +10,15 @@ Free maker tools by **nrmluvdev**: Wirie, Makie, Tunie, Flashie, Scopie, Meterie
 
 Each package has a *READ ME FIRST.txt*.
 
-<!-- release notes for 0.34.0-alpha: package.sh checks this line, so update the notes with every version -->
+<!-- release notes for 0.35.0-alpha: package.sh checks this line, so update the notes with every version -->
 ### New in {VERSION}
-- **New app: Drivie**, a driver checker and updater for Windows.
-  - It scans the computer and lists every device and peripheral with its driver, and marks the ones whose drivers are missing, faulty or out of date.
-  - One button, **Update all drivers**, makes a System Restore point, then downloads and installs every driver Windows Update offers, one at a time, and checks again.
-  - It never restarts the computer by itself. When everything is finished it tells you which drivers need a restart, and *Restart now* (a 60 second countdown you can cancel) is up to you.
-  - Drivers come only from Windows Update. On Linux, Mac and Raspberry Pi Drivie lists hardware only, and Tinkerie web shows a demo PC.
-  - Drivie is brand new and has had little testing on real Windows PCs: please [report anything odd](https://github.com/normanlove/tinkerie/issues).
-- Also in 0.33.0: Flashie makes PC install drives (Linux distributions, Windows 11 and 10), and Makie has Gridfinity bins and baseplates.
+- **Drivie is now Updatie, and has a System update tab.** It finds out which version of Windows, Linux or macOS you have and gets the newest one without waiting for it to be offered:
+  - **Windows:** shows your version and when Microsoft stopped updating it, then shows what is holding updates back (a locked target version such as 21H2, delayed or paused feature updates, an internal update server, switched-off update services, low disk space) and removes them on request, saving each setting to a .reg file first. It then fetches the update through Windows Update or Microsoft's own Installation Assistant (checked as signed by Microsoft). It reports the Windows 11 requirements but never bypasses them.
+  - **Linux:** package updates (apt, dnf, zypper, pacman) and release upgrades: Ubuntu's upgrader, Debian's documented steps with an /etc/apt backup, and Fedora's offline upgrade.
+  - **macOS:** software updates, and Apple's full installer for the next macOS.
+  - Like the Drivers tab it never restarts the computer by itself.
+- **Fixed: Drivers installed nothing.** On a Surface Go 3, Updatie found 14 drivers and installed none. Windows PowerShell mangled the list of drivers to install, so none matched. Fixed. Drivers that get no answer now show as failed rather than waiting, failures come with a plain-words explanation, and a new **Save log** button saves everything Updatie did for a bug report.
+- Updatie and its System update tab are new and have had little testing on real computers: please [report anything odd](https://github.com/normanlove/tinkerie/issues).
 
 Licensed under GPL-3.0-or-later.
 

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Updatie · Tinkerie</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Updatie: Installs missing and old Windows drivers in one click, and fetches the newest Windows, Linux or macOS version without waiting for it to be offered. Part of Tinkerie, free maker tools by nrmluvdev.">
+<meta property="og:title" content="Updatie · Tinkerie">
+<meta property="og:description" content="Updatie: Installs missing and old Windows drivers in one click, and fetches the newest Windows, Linux or macOS version without waiting for it to be offered. Part of Tinkerie, free maker tools by nrmluvdev.">
+<link rel="icon" href="img/icons/tinkerie.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@500;700&family=Unbounded:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div style="--app:#38bdf8">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="img/icons/tinkerie.png" alt="">Tinkerie</a>
+  <nav class="nav" aria-label="Main">
+    <div class="apps-menu"><button type="button" aria-expanded="false" aria-haspopup="true">Apps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="menu"><a href="wirie.html"><img src="img/icons/wirie.png" alt=""><span><b>Wirie</b><small>Design circuit boards and custom keyboards</small></span></a><a href="makie.html"><img src="img/icons/makie.png" alt=""><span><b>Makie</b><small>A Tinkercad-style 3D designer with threads</small></span></a><a href="tunie.html"><img src="img/icons/tunie.png" alt=""><span><b>Tunie</b><small>Print a test</small></span></a><a href="flashie.html"><img src="img/icons/flashie.svg" alt=""><span><b>Flashie</b><small>Flash ESP32</small></span></a><a href="scopie.html"><img src="img/icons/scopie.png" alt=""><span><b>Scopie</b><small>A friendly oscilloscope app for Hantek</small></span></a><a href="meterie.html"><img src="img/icons/meterie.png" alt=""><span><b>Meterie</b><small>Connect your multimeter to show huge readings</small></span></a><a href="probie.html"><img src="img/icons/probie.svg" alt=""><span><b>Probie</b><small>A serial monitor with a live plotter</small></span></a><a href="codie.html"><img src="img/icons/codie.svg" alt=""><span><b>Codie</b><small>A code explainer for 20+ languages</small></span></a><a href="fixie.html"><img src="img/icons/fixie.svg" alt=""><span><b>Fixie</b><small>A repair guide down to component level: quick checks</small></span></a><a href="updatie.html"><img src="img/icons/updatie.svg" alt=""><span><b>Updatie</b><small>Installs missing and old Windows drivers in one click</small></span></a><a class="menu-start" href="start.html">Getting started guide →</a></div></div>
+    <a class="hide-s" href="start.html">Getting started</a>
+    <a class="hide-s" href="https://tinkerie.net/web/">Use in browser</a>
+    <a class="hide-s" href="feedback.html">Report a bug</a>
+    <a class="hide-s" href="about.html">About Tinkerie</a>
+    <a class="hide-s" href="https://github.com/normanlove/tinkerie">GitHub</a>
+    <a class="btn btn-go" href="index.html#download" aria-label="Download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg><span class="lbl">Download</span></a>
+    <button class="theme" id="theme" type="button" aria-label="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
+  </nav>
+</div></header>
+<main id="main">
+<div class="ruler" aria-hidden="true"></div>
+<section class="app-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="You are here"><a href="index.html">Tinkerie</a><span aria-hidden="true">›</span><a href="index.html#apps">Apps</a><span aria-hidden="true">›</span><span>Updatie</span></nav>
+  <div class="grid">
+    <div>
+      <div class="app-title"><img src="img/icons/updatie.svg" alt=""><div><h1>Updatie</h1><span class="ver">Version 0.2.0-alpha · in Tinkerie 0.35.0-alpha</span><span class="alpha-pill">Alpha</span></div></div>
+      <p class="lead">Fix missing drivers, and get the Windows, Linux or macOS update you are being kept waiting for.</p>
+      <div class="plain"><span class="label">In plain words</span><p>Updatie has two tabs. Drivers lists every device and peripheral connected to your computer and shows which need a driver, then installs the missing and out-of-date ones from Windows Update in one click. System update finds out which version of Windows, Linux or macOS you have and installs the newest one without waiting for it to be offered. If you are stuck on an old Windows version such as 21H2, it shows what is holding the update back (a locked version number, delayed feature updates, a switched-off update service), removes those on request, and then fetches the update. It makes a restore point or backup first where it can, and it never restarts your computer: you choose when.</p></div>
+      <div class="chips"><span class="chip">Scans every device</span><span class="chip">One-click drivers</span><span class="chip">Gets stuck Windows updates moving</span><span class="chip">Linux release upgrades</span><span class="chip">macOS updates</span><span class="chip">No automatic restart</span><span class="chip">Demo mode</span></div>
+      <div class="hero" style="padding:0"><div class="cta"><a class="btn btn-go" href="index.html#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Download Tinkerie</a><a class="btn btn-line" href="https://tinkerie.net/web/updatie/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>Open in your browser</a><a class="btn btn-line" href="#first">First five minutes</a></div><p class="osnote">You'll need: Windows 10 or 11 for drivers; Windows, Linux or a Mac for system updates. <a href="#web">What the browser version can and can't do</a>.</p></div>
+    </div>
+    <figure><div class="shot"><span class="tag">Updatie</span><button class="zoom" type="button" data-full="img/shots/updatie-system.webp" data-caption="System update: this PC is stuck on Windows 11 21H2, and Updatie shows exactly why." aria-label="Enlarge: System update: this PC is stuck on Windows 11 21H2, and Updatie shows exactly why."><img src="img/shots/updatie-system.webp" alt="System update: this PC is stuck on Windows 11 21H2, and Updatie shows exactly why." width="1440" height="900"></button></div><figcaption>System update: this PC is stuck on Windows 11 21H2, and Updatie shows exactly why.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band alt" id="first"><div class="wrap">
+  <div class="head"><div><span class="label">Your first five minutes</span><h2>Try this first</h2></div></div>
+  <ol class="firsts"><li><h3>Open Updatie</h3><p>Windows asks once for permission to make changes, because installing needs it. Choose Yes.</p></li><li><h3>Drivers tab</h3><p>Your devices appear grouped by type. Press Update all drivers to install every missing and old driver.</p></li><li><h3>System update tab</h3><p>See your version, what is holding updates back, and the ways to update. Press Fix all of these, then Update now.</p></li><li><h3>Restart when you like</h3><p>If an update needs a restart, Updatie says so and waits. Restart now starts a countdown you can cancel.</p></li></ol>
+</div></section>
+
+<section class="band"><div class="wrap"><div class="head"><div><span class="label">Screenshots</span><h2>A closer look</h2><p>Click any picture to see it bigger.</p></div></div><div class="thumbs"><figure><div class="shot"><button class="zoom" type="button" data-full="img/shots/updatie-scan.webp" data-caption="Drivers: every device and peripheral, with what needs a driver." aria-label="Enlarge: Drivers: every device and peripheral, with what needs a driver."><img src="img/shots/updatie-scan-sm.webp" alt="Drivers: every device and peripheral, with what needs a driver." width="720" height="450" loading="lazy"></button></div><figcaption>Drivers: every device and peripheral, with what needs a driver.</figcaption></figure><figure><div class="shot"><button class="zoom" type="button" data-full="img/shots/updatie-install.webp" data-caption="One click: each update downloads and installs in turn, with progress." aria-label="Enlarge: One click: each update downloads and installs in turn, with progress."><img src="img/shots/updatie-install-sm.webp" alt="One click: each update downloads and installs in turn, with progress." width="720" height="450" loading="lazy"></button></div><figcaption>One click: each update downloads and installs in turn, with progress.</figcaption></figure><figure><div class="shot"><button class="zoom" type="button" data-full="img/shots/updatie-done.webp" data-caption="Finished: the restart is left to you." aria-label="Enlarge: Finished: the restart is left to you."><img src="img/shots/updatie-done-sm.webp" alt="Finished: the restart is left to you." width="720" height="450" loading="lazy"></button></div><figcaption>Finished: the restart is left to you.</figcaption></figure></div></div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><div><span class="label">Everything it does</span><h2>Features</h2></div></div>
+  <div class="features"><div class="feature"><h3>Drivers</h3><p>Everything plugged in or built in.</p><ul><li>Graphics, sound, network, Bluetooth, USB, monitors, cameras, printers, drives and more, with each driver&#x27;s version and date</li><li>Marks devices that are OK, out of date, missing a driver or faulty, and says why</li><li>One click installs the signed drivers Windows Update offers, after a System Restore point, one at a time</li><li>Plain-words explanations of Windows Update error codes, and a Save log button to send to a helper</li></ul></div><div class="feature"><h3>Windows versions</h3><p>For a PC stuck on an old version.</p><ul><li>Shows your version, build and when Microsoft stopped security updates for it</li><li>Finds what is holding updates back: a locked target version, delayed feature updates, paused updates, an internal update server, disabled update services, low disk space</li><li>Removes those on request, saving each setting to a .reg file first so it can be put back</li><li>Checks the Windows 11 requirements, and never bypasses them</li><li>Fetches the update through Windows Update, or through Microsoft&#x27;s own Installation Assistant, which it checks is signed by Microsoft</li></ul></div><div class="feature"><h3>Linux and macOS</h3><p>Packages and whole releases.</p><ul><li>Linux: package updates with apt, dnf, zypper or pacman</li><li>Release upgrades: Ubuntu&#x27;s own upgrader, Debian&#x27;s documented steps (with an /etc/apt backup), and Fedora&#x27;s offline upgrade</li><li>macOS: software updates, and Apple&#x27;s full installer for the next macOS, opened for you to continue</li></ul></div><div class="feature"><h3>You choose the restart</h3><p>Never automatic.</p><ul><li>Updatie never restarts the computer by itself, in the middle or at the end</li><li>When it&#x27;s all finished it lists what needs a restart</li><li>Restart now gives a countdown that you can cancel, or just restart later</li></ul></div></div>
+</div></section>
+
+
+
+<section class="band" id="web"><div class="wrap">
+  <div class="head"><div><span class="label">Tinkerie web</span><h2>Updatie in your browser</h2><p>Nothing to download or install: Updatie runs in the page, on your own computer. There are no accounts and no server, so what you make stays in your browser and nobody else can see it. Made for Chrome or Edge on a computer (Windows, Mac, Linux or Chromebook).</p></div>
+  <a class="btn btn-go" href="https://tinkerie.net/web/updatie/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg>Open Updatie in your browser</a></div>
+  <div class="webcols"><div class="webcol yes"><h3>Works the same</h3><ul><li>The whole interface with a made-up demo PC: the Drivers tab, the System update tab (why a PC is stuck on an old Windows version, fixing it, installing), progress, and the restart choice</li></ul></div><div class="webcol mid"><h3>Works, but differently</h3><ul><li>Everything is a demonstration: nothing is installed, changed or restarted</li></ul></div><div class="webcol no"><h3>Desktop app only</h3><ul><li>Scanning this computer and installing real drivers or system updates: a web page can’t do either. Use the desktop app</li></ul></div></div>
+</div></section>
+
+<section class="band alt"><div class="wrap stack">
+  <div class="head" style="margin:0"><div><span class="label">Before you start</span><h2>Good to know</h2></div></div><div class="stack"><div class="callout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-9.5v.5"/></svg><p>Drivers install on Windows only; on Linux and Mac that tab lists hardware. Updatie doesn&#x27;t get around Microsoft&#x27;s hardware requirements for Windows 11. Tinkerie web shows a demo PC, because a web page can&#x27;t change your system.</p></div></div>
+  <div class="head" style="margin:30px 0 0"><div><span class="label">Works well with</span><h2>Pairs nicely with</h2></div></div>
+  <div class="pairs"><a class="pair" href="flashie.html"><img src="img/icons/flashie.svg" alt=""><div><b>Flashie</b><p>Writes the Windows installer to a USB drive when you need a fresh start.</p></div></a><a class="pair" href="fixie.html"><img src="img/icons/fixie.svg" alt=""><div><b>Fixie</b><p>Repair guide for when a device still won&#x27;t work.</p></div></a></div>
+  <nav class="pager" aria-label="Other apps" style="margin-top:30px">
+    <a href="fixie.html"><span class="muted">← Previous app</span><b>Fixie</b></a>
+    <a href="wirie.html"><span class="muted">Next app →</span><b>Wirie</b></a>
+  </nav>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="stack">
+    <a class="brand" href="index.html"><img src="img/icons/tinkerie.png" alt="">Tinkerie</a>
+    <p>Free maker tools, designed and created by <b>nrmluvdev</b>. Version 0.35.0-alpha: Tinkerie is in alpha.</p>
+    <p>Free software under the GNU GPL, version 3 or later. It comes with no warranty.</p>
+  </div>
+  <div><h4>The apps</h4><ul><li><a href="wirie.html">Wirie</a></li><li><a href="makie.html">Makie</a></li><li><a href="tunie.html">Tunie</a></li><li><a href="flashie.html">Flashie</a></li><li><a href="scopie.html">Scopie</a></li><li><a href="meterie.html">Meterie</a></li><li><a href="probie.html">Probie</a></li><li><a href="codie.html">Codie</a></li><li><a href="fixie.html">Fixie</a></li><li><a href="updatie.html">Updatie</a></li></ul></div>
+  <div><h4>Help and source</h4><ul>
+    <li><a href="start.html">Getting started</a></li>
+    <li><a href="about.html">About Tinkerie</a></li>
+    <li><a href="index.html#faq">Questions</a></li>
+    <li><a href="https://github.com/normanlove/tinkerie/releases">All downloads</a></li>
+    <li><a href="https://github.com/normanlove/tinkerie">Source code on GitHub</a></li>
+    <li><a href="https://tinkerie.net/web/">Tinkerie web (in your browser)</a></li>
+    <li><a href="feedback.html">Report a bug or ask for a feature</a></li>
+    <li><a href="https://github.com/normanlove/tinkerie/issues">Open reports and ideas</a></li>
+    <li><a href="code-signing.html">Code signing policy</a></li>
+  </ul></div>
+</div></footer>
+<script src="site.js"></script>
+</div>
+</body>
+</html>

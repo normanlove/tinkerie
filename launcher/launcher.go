@@ -24,7 +24,7 @@ import (
 )
 
 // Version is the suite version shown in the launcher.
-const Version = "0.34.0-alpha"
+const Version = "0.35.0-alpha"
 
 // App describes one tile in the launcher.
 type App struct {
@@ -48,20 +48,20 @@ var Apps = []App{
 	{"probie", "Probie", "Serial monitor and logic analyser that explains captures in plain words: its own, and Scopie's and Meterie's", "0.8.3-alpha", "probie.svg", "", false},
 	{"codie", "Codie", "Code explainer: what each line of code does and why", "0.5.0-alpha", "codie.svg", "", false},
 	{"fixie", "Fixie", "Repair guide: quick checks, board-level fault finding and your own builds, using Meterie, Scopie and Probie", "0.5.0-alpha", "fixie.svg", "", false},
-	{"drivie", "Drivie", "Driver checker: finds every device and peripheral, then downloads and installs missing and out-of-date Windows drivers in one click", "0.1.0-alpha", "drivie.svg", "", false},
+	{"updatie", "Updatie", "Driver and system updater: installs missing drivers, and gets the Windows, Linux or macOS update you are being kept waiting for", "0.2.0-alpha", "updatie.svg", "", false},
 }
 
 // What each app can't do yet on this system (see PORTING.md).
 var limits = map[string]map[string]string{
 	"linux": {
 		"scopie": "PicoScope: not on Linux yet",
-		"drivie": "Lists hardware only: installing drivers is Windows-only",
+		"updatie": "Lists hardware only: installing drivers is Windows-only",
 	},
 	"darwin": {
-		"drivie": "Lists hardware only: installing drivers is Windows-only",
+		"updatie": "Lists hardware only: installing drivers is Windows-only",
 	},
 	"android": {
-		"drivie":  "Windows only (shows a demo here)",
+		"updatie":  "Windows only (shows a demo here)",
 		"meterie": "USB-serial meters and Camera mode on Android",
 		"flashie": "Compiling Arduino code needs a computer",
 	},
