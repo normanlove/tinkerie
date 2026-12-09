@@ -109,3 +109,10 @@ footer.bar { display: flex; gap: 18px; justify-content: space-between; flex-wrap
 .hint { color: var(--muted); margin: 0 0 10px; }
 .notes { margin: 0; padding-left: 18px; color: var(--muted); } .notes li { margin-bottom: 6px; }
 .upd .btn { padding: 4px 12px; }
+
+/* overall progress bar: a moving sheen shows it is alive while it works */
+.bar-wrap.busy .bar-fill { background-image: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.35) 50%, rgba(255,255,255,0) 100%), var(--grad); background-size: 200px 100%, 100% 100%; background-repeat: no-repeat, no-repeat; animation: sheen 1.4s linear infinite; }
+@keyframes sheen { from { background-position: -200px 0, 0 0; } to { background-position: calc(100% + 200px) 0, 0 0; } }
+@media (prefers-reduced-motion: reduce) { .bar-wrap.busy .bar-fill { animation: none; } }
+.bar-wrap { height: 12px; }
+.current { font-variant-numeric: tabular-nums; }

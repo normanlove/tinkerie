@@ -49,7 +49,7 @@
       <li data-p="installing">Install</li>
       <li data-p="verifying">Check again</li>
     </ol>
-    <div class="bar-wrap" id="barWrap" hidden><div class="bar-fill" id="barFill"></div></div>
+    <div class="bar-wrap" id="barWrap" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><div class="bar-fill" id="barFill"></div></div>
     <div id="current" class="current"></div>
   </section>
 
@@ -101,6 +101,11 @@
       <button id="osInstall" class="btn primary big" title="Update now" disabled>Update now</button>
       <button id="osStop" class="btn ghost" title="Stop after this one" hidden>Stop after this one</button>
     </div>
+  </section>
+
+  <section id="osProgress" class="steps card" aria-label="Progress" hidden>
+    <div class="bar-wrap" id="osBarWrap" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="bar-fill" id="osBarFill"></div></div>
+    <div id="osCurrent" class="current"></div>
   </section>
 
   <section id="osBlockCard" class="card" hidden>

@@ -102,6 +102,9 @@ type State struct {
 	Summary       *Summary  `json:"summary,omitempty"`
 	Started       time.Time `json:"started"`
 	Seq           int       `json:"seq"`
+	Run           string    `json:"run"`     // check or fix
+	Percent       int       `json:"percent"` // overall progress of the run, 0-100
+	Stage         string    `json:"stage"`   // what it is doing now, in words
 }
 
 type engine struct {
@@ -123,6 +126,7 @@ func (e *engine) snapshot() State {
 	s.Devices = append([]Device{}, e.st.Devices...)
 	s.Updates = append([]Update{}, e.st.Updates...)
 	s.Log = append([]string{}, e.st.Log...)
+	s.Percent, s.Stage = driverProgress(s)
 	return s
 }
 
@@ -150,7 +154,7 @@ func (e *engine) logf(format string, a ...any) {
 }
 
 // start claims the engine for one run; false if something is already running.
-func (e *engine) start(phase string) (context.Context, bool) {
+func (e *engine) start(phase, run string) (context.Context, bool) {
 	e.mu.Lock()
 	defer e.mu.Unlock()
 	if e.st.Busy {
@@ -160,6 +164,7 @@ func (e *engine) start(phase string) (context.Context, bool) {
 	e.cancel = cancel
 	e.st.Busy = true
 	e.st.Phase = phase
+	e.st.Run = run
 	e.st.Error = ""
 	e.st.Summary = nil
 	e.st.Started = time.Now()
@@ -194,7 +199,7 @@ func (e *engine) Cancel() {
 
 // Check scans the hardware and looks for driver updates, installing nothing.
 func (e *engine) Check() bool {
-	ctx, ok := e.start("scanning")
+	ctx, ok := e.start("scanning", "check")
 	if !ok {
 		return false
 	}
@@ -256,7 +261,7 @@ func (e *engine) scanAndSearch(ctx context.Context) error {
 // Fix is the one-click run: scan, search, install everything wanted, check
 // again. It never restarts the computer. ids limits it to some updates; empty means all.
 func (e *engine) Fix(ids []string) bool {
-	ctx, ok := e.start("scanning")
+	ctx, ok := e.start("scanning", "fix")
 	if !ok {
 		return false
 	}

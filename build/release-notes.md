@@ -10,15 +10,10 @@ Free maker tools by **nrmluvdev**: Wirie, Makie, Tunie, Flashie, Scopie, Meterie
 
 Each package has a *READ ME FIRST.txt*.
 
-<!-- release notes for 0.35.0-alpha: package.sh checks this line, so update the notes with every version -->
+<!-- release notes for 0.35.1-alpha: package.sh checks this line, so update the notes with every version -->
 ### New in {VERSION}
-- **Drivie is now Updatie, and has a System update tab.** It finds out which version of Windows, Linux or macOS you have and gets the newest one without waiting for it to be offered:
-  - **Windows:** shows your version and when Microsoft stopped updating it, then shows what is holding updates back (a locked target version such as 21H2, delayed or paused feature updates, an internal update server, switched-off update services, low disk space) and removes them on request, saving each setting to a .reg file first. It then fetches the update through Windows Update or Microsoft's own Installation Assistant (checked as signed by Microsoft). It reports the Windows 11 requirements but never bypasses them.
-  - **Linux:** package updates (apt, dnf, zypper, pacman) and release upgrades: Ubuntu's upgrader, Debian's documented steps with an /etc/apt backup, and Fedora's offline upgrade.
-  - **macOS:** software updates, and Apple's full installer for the next macOS.
-  - Like the Drivers tab it never restarts the computer by itself.
-- **Fixed: Drivers installed nothing.** On a Surface Go 3, Updatie found 14 drivers and installed none. Windows PowerShell mangled the list of drivers to install, so none matched. Fixed. Drivers that get no answer now show as failed rather than waiting, failures come with a plain-words explanation, and a new **Save log** button saves everything Updatie did for a bug report.
-- Updatie and its System update tab are new and have had little testing on real computers: please [report anything odd](https://github.com/normanlove/tinkerie/issues).
+- **Updatie shows one overall progress bar.** On both tabs a bar and a percentage cover the whole job: scanning, asking Windows Update, the restore point, each install (counted driver by driver or update by update) and the final check. It says what it is doing right now, for example "Installing driver 2 of 14", and moves along while it works.
+- Also in 0.35.0: Drivie became **Updatie** with a System update tab (Windows, Linux and macOS), and the fix for drivers that installed nothing on some PCs.
 
 Licensed under GPL-3.0-or-later.
 

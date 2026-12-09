@@ -613,7 +613,7 @@ APPS = [
     pairs=[("meterie", "Show your multimeter's readings on the computer and log them over time."), ("scopie", "Follow a signal through a circuit with an oscilloscope.")],
   ),
   dict(
-    id="updatie", needshort="Windows, Linux or Mac", name="Updatie", ver="0.2.0-alpha", color="#38bdf8", icon="updatie.svg",
+    id="updatie", needshort="Windows, Linux or Mac", name="Updatie", ver="0.2.1-alpha", color="#38bdf8", icon="updatie.svg",
     tagline="Fix missing drivers, and get the Windows, Linux or macOS update you are being kept waiting for.",
     short="Installs missing and old Windows drivers in one click, and fetches the newest Windows, Linux or macOS version without waiting for it to be offered.",
     need="Windows 10 or 11 for drivers; Windows, Linux or a Mac for system updates",

@@ -60,6 +60,13 @@
       $("osNote").className = "hero-sub" + (i.support === "ended" ? " bad" : "");
       btn.disabled = !st.updates.some((u) => u.selected && u.state !== "done");
     }
+    // one bar for the whole run
+    const showBar = st.busy || (st.phase === "done" && (st.run === "install" || st.run === "fix"));
+    $("osProgress").hidden = !showBar;
+    $("osBarWrap").classList.toggle("busy", !!st.busy);
+    $("osBarWrap").setAttribute("aria-valuenow", st.percent);
+    $("osBarFill").style.width = st.percent + "%";
+    $("osCurrent").textContent = st.percent + "%" + (st.stage ? "  ·  " + st.stage : "");
     $("osStop").hidden = st.phase !== "installing";
     const nSel = st.updates.filter((u) => u.selected && u.state !== "done").length;
     btn.textContent = nSel ? "Update now (" + nSel + ")" : "Update now";

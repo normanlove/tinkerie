@@ -12,12 +12,12 @@ Everything, in every app. Every app has teaching mode: point at anything to see 
 F2 turns it off.
 
 New in {VERSION}:
-- Drivie is now Updatie, with a System update tab: finds why Windows is stuck
-  on an old version (21H2...), fixes it, and fetches the update. Also Linux
-  and macOS updates. The restart is always left to you.
-- Fixed: Drivers installed nothing on some PCs (a Surface Go 3).
+- Updatie shows one overall progress bar for everything it does, with what it
+  is doing right now ("Installing driver 2 of 14").
 
 Also in recent alpha builds:
+- 0.35.0-alpha: Drivie is now Updatie, with a System update tab (Windows,
+  Linux, macOS); fixed drivers installing nothing on some PCs.
 - 0.34.0-alpha: New app Drivie, a driver updater for Windows (now Updatie).
 - 0.33.0-alpha: Flashie makes PC install drives (Linux, Windows 11/10);
   Makie has Gridfinity bins and baseplates.

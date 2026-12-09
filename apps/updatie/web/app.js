@@ -80,12 +80,12 @@
       const i = order.indexOf(li.dataset.p);
       li.className = st.busy ? (i < idx ? "past" : i === idx ? "now" : "") : "past";
     });
-    const inst = st.updates.filter((u) => u.selected && u.state);
-    const doneN = inst.filter((u) => ["done", "failed", "skipped"].includes(u.state)).length;
-    $("barWrap").hidden = !inst.length;
-    $("barFill").style.width = inst.length ? Math.round(100 * (doneN + (st.phase === "installing" ? 0.5 : 0)) / inst.length) + "%" : "0";
-    const cur = st.updates.find((u) => u.state === "downloading" || u.state === "installing");
-    $("current").textContent = cur ? (cur.state === "downloading" ? "Downloading " : "Installing ") + cur.title + "  (" + (doneN + 1) + " of " + inst.length + ")" : "";
+    // one bar for the whole run (scan, search, restore point, install, check again)
+    $("barWrap").hidden = false;
+    $("barWrap").classList.toggle("busy", !!st.busy);
+    $("barWrap").setAttribute("aria-valuenow", st.percent);
+    $("barFill").style.width = st.percent + "%";
+    $("current").textContent = st.percent + "%" + (st.stage ? "  ·  " + st.stage : "");
 
     // restart card: only after a run, never automatic
     const need = st.rebootNeeded || st.rebootPending;

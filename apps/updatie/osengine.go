@@ -105,6 +105,9 @@ type OSState struct {
 	RestartAt     string     `json:"restartAt,omitempty"`
 	Admin         bool       `json:"admin"`
 	Seq           int        `json:"seq"`
+	Run           string     `json:"run"`     // check, fix or install
+	Percent       int        `json:"percent"` // overall progress of the run, 0-100
+	Stage         string     `json:"stage"`   // what it is doing now, in words
 }
 
 type osEngine struct {
@@ -132,6 +135,7 @@ func (e *osEngine) snapshot() OSState {
 	s.Updates = append([]OSUpdate{}, e.st.Updates...)
 	s.Notes = append([]string{}, e.st.Notes...)
 	s.Log = append([]string{}, e.st.Log...)
+	s.Percent, s.Stage = osProgress(s)
 	return s
 }
 
@@ -158,7 +162,7 @@ func (e *osEngine) logf(format string, a ...any) {
 	})
 }
 
-func (e *osEngine) start(phase string) (context.Context, bool) {
+func (e *osEngine) start(phase, run string) (context.Context, bool) {
 	e.mu.Lock()
 	defer e.mu.Unlock()
 	if e.st.Busy {
@@ -168,6 +172,7 @@ func (e *osEngine) start(phase string) (context.Context, bool) {
 	e.cancel = cancel
 	e.st.Busy = true
 	e.st.Phase = phase
+	e.st.Run = run
 	e.st.Error = ""
 	e.st.Seq++
 	return ctx, true
@@ -258,7 +263,7 @@ func nonNilS(x []string) []string {
 
 // Check looks at the system and installs nothing.
 func (e *osEngine) Check() bool {
-	ctx, ok := e.start("checking")
+	ctx, ok := e.start("checking", "check")
 	if !ok {
 		return false
 	}
@@ -274,7 +279,7 @@ func (e *osEngine) Check() bool {
 
 // FixBlockers removes the chosen blockers (all fixable ones when ids is empty), then checks again.
 func (e *osEngine) FixBlockers(ids []string) bool {
-	ctx, ok := e.start("fixing")
+	ctx, ok := e.start("fixing", "fix")
 	if !ok {
 		return false
 	}
@@ -322,7 +327,7 @@ func (e *osEngine) FixBlockers(ids []string) bool {
 
 // Install does the selected updates (all selected ones when ids is empty). Never restarts.
 func (e *osEngine) Install(ids []string) bool {
-	ctx, ok := e.start("installing")
+	ctx, ok := e.start("installing", "install")
 	if !ok {
 		return false
 	}
