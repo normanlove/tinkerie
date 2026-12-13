@@ -10,10 +10,9 @@ Free maker tools by **nrmluvdev**: Wirie, Makie, Tunie, Flashie, Scopie, Meterie
 
 Each package has a *READ ME FIRST.txt*.
 
-<!-- release notes for 0.35.1-alpha: package.sh checks this line, so update the notes with every version -->
+<!-- release notes for 0.35.2-alpha: package.sh checks this line, so update the notes with every version -->
 ### New in {VERSION}
-- **Updatie shows one overall progress bar.** On both tabs a bar and a percentage cover the whole job: scanning, asking Windows Update, the restore point, each install (counted driver by driver or update by update) and the final check. It says what it is doing right now, for example "Installing driver 2 of 14", and moves along while it works.
-- Also in 0.35.0: Drivie became **Updatie** with a System update tab (Windows, Linux and macOS), and the fix for drivers that installed nothing on some PCs.
+- **Fixed: Updatie no longer sends Windows 11 PCs to the PC Health Check window.** On a PC already running Windows 11, Updatie used to download Microsoft's Installation Assistant, which only opens a "download and run PC Health Check" screen there, while Updatie said "done" and the update never started. Windows 11 PCs now get their updates through Windows Update only. The Windows 10 to Windows 11 upgrade and the Windows 10 Update Assistant are unchanged.
 
 Licensed under GPL-3.0-or-later.
 

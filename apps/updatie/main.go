@@ -36,7 +36,7 @@ var webFS embed.FS
 
 const (
 	appName     = "Updatie"
-	appVersion  = "0.2.1-alpha"
+	appVersion  = "0.2.2-alpha"
 	appAuthor   = "nrmluvdev"
 	defaultPort = 47826
 )
