@@ -48,12 +48,12 @@ func TestWindowsStuckOn21H2(t *testing.T) {
 	}
 	var assistant bool
 	for _, u := range res.Updates {
-		if u.ID == "assistant11" && u.Recommended {
+		if u.ID == "assistant11" {
 			assistant = true
 		}
 	}
-	if !assistant {
-		t.Errorf("expected the Installation Assistant to be offered: %+v", res.Updates)
+	if assistant {
+		t.Errorf("the Installation Assistant must not be offered on a PC already running Windows 11: %+v", res.Updates)
 	}
 }
 

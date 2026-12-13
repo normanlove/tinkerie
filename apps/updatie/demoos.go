@@ -94,7 +94,15 @@ func (d *demoOS) Check(ctx context.Context, emit func(string)) (OSCheck, error) 
 				Feature bool    `json:"feature"`
 			}{"kb5034204", "2025-01 Cumulative Update for Windows 11 Version 21H2 (KB5034204)", 312, false})
 		}
-		if d.installed["assistant11"] {
+		if !d.installed["wu:featurepack"] {
+			raw.Offered = append(raw.Offered, struct {
+				ID      string  `json:"id"`
+				Title   string  `json:"title"`
+				SizeMB  float64 `json:"sizeMB"`
+				Feature bool    `json:"feature"`
+			}{"featurepack", "Feature update to Windows 11, version 25H2", 1800, true})
+		}
+		if d.installed["wu:featurepack"] {
 			raw.DisplayVersion, raw.Build = "25H2", "26200"
 		}
 		res = buildWindows(raw, time.Now())

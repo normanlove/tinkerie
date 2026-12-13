@@ -268,9 +268,8 @@ func buildWindows(r winRaw, now time.Time) OSCheck {
 	}
 	switch {
 	case build >= 22000 && build < newest11.Build:
-		out.Updates = append(out.Updates, OSUpdate{ID: "assistant11", Title: "Windows 11 Installation Assistant: update to the newest Windows 11",
-			Kind: "feature", Method: "assistant", Version: newest11.Version, Recommended: !haveFeature,
-			Note: "Microsoft's own tool. It downloads and installs the newest Windows 11 straight away, without waiting for Windows Update to offer it, and keeps your files and apps."})
+		// Already on Windows 11: Microsoft's Installation Assistant just asks for the PC Health Check app
+		// there, so it is deliberately not offered. Feature updates come through Windows Update (above).
 		info.Newest = newest11.Product + " " + newest11.Version
 	case build < 22000 && win11Ready:
 		out.Updates = append(out.Updates, OSUpdate{ID: "assistant11", Title: "Windows 11 Installation Assistant: upgrade this PC to Windows 11",
